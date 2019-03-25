@@ -1,6 +1,6 @@
 | SVG feature | Android VectorDrawable support status |
 | --- | --- |
-| Path fill rule | See [this page](../Path-fill-rule-support) |
+| Path fill rule | See [this page](./Path-fill-rule-support) |
 | Patterns | :x: |
 | Masks | :x: |
 | Embedded bitmap images | :x: |
