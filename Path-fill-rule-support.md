@@ -1,4 +1,4 @@
-VectorDrawable path **fill-rule** is always **non-zero** and cannot be changed prior to Android 7.0 (Nougat).
+VectorDrawable path **fill-rule** is always **non-zero** and cannot be changed prior to Android 7.0 (Nougat, API level 24).
 If you end up with areas filled that should not be filled, that is because the SVG image was created using even-odd rule instead.
 There are three ways to deal with this problem: try specifying the `Fix fill type` option, manually edit SVGs in vector graphics software or convert for Android 7.0+.
 
