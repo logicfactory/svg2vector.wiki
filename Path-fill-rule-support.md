@@ -15,6 +15,6 @@ If you are using Sketch, select the path, right to the *Fills* property title th
 To reverse the path direction apply *Layer* → *Paths* → *Reverse Order* command from the main menu.
 
 ### Converting for Android 7.0+
-By default, for older devices, Android Studio will generate PNG images at build time. Alternatively, you can try AndroidX VectorDrawableCompat.
+By default, for older devices, Android Studio generates PNG images at build time. Alternatively, you can try AndroidX VectorDrawableCompat.
 
 _It won't help if a clipping path uses the even-odd fill-rule._
