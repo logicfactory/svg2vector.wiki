@@ -8,7 +8,7 @@ This option is experimental, but it is worth trying first (if fails, please [ope
 _The converter suggests specifying the option if necessary. Slows down conversion when enabled._
 
 ### Manual editing
-If you are using Inkscape, open *Object* → *Fill and Stroke…* and in the *Fill* tab choose *Fill is solid unless a subpath is counter-directional.*
+If you are using Inkscape, open *Object* → *Fill and Stroke…* and in the *Fill* tab choose *Fill is solid unless a subpath is counterdirectional.*
 If you see improperly filled area after this operation, using F2 tool select subpath around that area and apply *Path* → *Reverse* command from the main menu.
 
 If you are using Sketch, select the path, right to the *Fills* property title there is settings icon, click it and choose *Non-Zero* option.
