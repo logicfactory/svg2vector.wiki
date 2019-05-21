@@ -9,9 +9,9 @@ _The converter suggests specifying the option if necessary. Slows down conversio
 
 ### Manual editing
 If you are using Inkscape, open *Object* → *Fill and Stroke…* and in the *Fill* tab choose *Fill is solid unless a subpath is counterdirectional.*
-If you see improperly filled area after this operation, using F2 tool select subpath around that area and apply *Path* → *Reverse* command from the main menu.
+If you see an improperly filled area after this operation, using F2 tool select subpath around that area and apply *Path* → *Reverse* command from the main menu.
 
-If you are using Sketch, select the path, right to the *Fills* property title there is settings icon, click it and choose *Non-Zero* option.
+If you are using Sketch, select the path, right to the *Fills* property title there is a settings icon, click it and choose *Non-Zero* option.
 To reverse the path direction apply *Layer* → *Paths* → *Reverse Order* command from the main menu.
 
 ### Converting for Android 7.0+
